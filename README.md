@@ -1,18 +1,18 @@
-# Hi, I'm Abdoulaye 👋
+# Hi, I'm Abdoulaye 
 
-### 💻 Computer Science Student | Aspiring Full Stack Developer
+###  Computer Science Student | Aspiring Full Stack Developer
 
 I'm a Computer Science student at Institut Supérieur d'Informatique (ISI), Senegal.
 
 I'm passionate about web development, software engineering, and technology. I enjoy learning new technologies and building projects that solve real-world problems.
 
-### 🚀 About Me
+###  About Me
 
-- 🎓 Computer Science student at ISI
-- 🌍 Based in Senegal
-- 💻 Interested in Web Development and Software Engineering
-- 🌱 Currently learning JavaScript, Python and Java
-- 🎯 Goal: Become a Full Stack Developer and Software Engineer
+-  Computer Science student at ISI
+-  Based in Senegal
+-  Interested in Web Development and Software Engineering
+-  Currently learning JavaScript, Python and Java
+-  Goal: Become a Full Stack Developer and Software Engineer
 
 ### 🛠️ Technologies & Tools
 
@@ -42,4 +42,4 @@ I'm passionate about web development, software engineering, and technology. I en
 
 ---
 
-⭐ *Always learning, always building, always improving.*
+ *Always learning, always building, always improving.*
