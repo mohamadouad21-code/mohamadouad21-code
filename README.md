@@ -1,16 +1,45 @@
-## Hi there 👋
+# Hi, I'm Abdoulaye 👋
 
-<!--
-**mohamadouad21-code/mohamadouad21-code** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 Computer Science Student | Aspiring Full Stack Developer
 
-Here are some ideas to get you started:
+I'm a Computer Science student at Institut Supérieur d'Informatique (ISI), Senegal.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm passionate about web development, software engineering, and technology. I enjoy learning new technologies and building projects that solve real-world problems.
+
+### 🚀 About Me
+
+- 🎓 Computer Science student at ISI
+- 🌍 Based in Senegal
+- 💻 Interested in Web Development and Software Engineering
+- 🌱 Currently learning JavaScript, Python and Java
+- 🎯 Goal: Become a Full Stack Developer and Software Engineer
+
+### 🛠️ Technologies & Tools
+
+**Currently learning and working with:**
+
+- HTML5
+- CSS3
+- JavaScript
+- Python
+- Java
+- Git & GitHub
+
+**Exploring:**
+- React
+- Next.js
+- TypeScript
+- Supabase
+
+### 📂 My Projects
+
+- **PIXELWAVE** — A digital platform helping businesses improve their online visibility.
+- **ÉTUDIANT+** — A web application designed to help students manage their academic and personal organization.
+
+### 📫 Connect With Me
+
+- GitHub: [@mohamdouad21-code](https://github.com/mohamdouad21-code)
+
+---
+
+⭐ *Always learning, always building, always improving.*
